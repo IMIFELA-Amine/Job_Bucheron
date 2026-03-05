@@ -1,6 +1,7 @@
 -- fxmanifest.lua
 fx_version 'cerulean'
 game 'gta5'
+lua54 'yes'
 
 description 'Script de métier Bûcheron'
 version '1.0.0'

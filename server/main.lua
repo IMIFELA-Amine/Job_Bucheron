@@ -30,3 +30,16 @@ AddEventHandler('bucheron:vendreBois', function()
 
 
 end)
+
+
+RegisterNetEvent('esx:setJob')
+AddEventHandler('esx:setJob', function(job)
+    -- Le code ici s'exécute dès que le métier change ! 🚩
+    -- 'job' contient les nouvelles infos (nom, grade, etc.)
+    
+    -- 1. On commence par supprimer les anciens blips pour ne pas les doubler
+    -- (Il faudra ajouter une logique de suppression)
+
+    -- 2. On relance la création
+    CreerBlipsMetier()
+end)
